@@ -1,0 +1,2 @@
+adblock.turtlecute.org##.adbox.banner_ads.adsbox
+d3ward.github.io##.textads
